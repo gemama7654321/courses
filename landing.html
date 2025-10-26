@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مرحبًا بك في موقع تعلم البرمجة</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #1e1e2f, #252547);
+            overflow: hidden;
+            flex-direction: column;
+            font-family: "Cairo", sans-serif;
+        }
+
+        .logo {
+            font-size: 40px;
+            color: #00ffcc;
+            text-shadow: 0 0 10px #00ffcc;
+            animation: glowText 2s ease-in-out infinite;
+        }
+
+        @keyframes glowText {
+            0% {
+                text-shadow: 0 0 10px #00ffcc;
+                transform: scale(1);
+            }
+
+            50% {
+                text-shadow: 0 0 25px #00ffff;
+                transform: scale(1.1);
+            }
+
+            100% {
+                text-shadow: 0 0 10px #00ffcc;
+                transform: scale(1);
+            }
+        }
+
+        .loader {
+            margin-top: 30px;
+            width: 80px;
+            height: 80px;
+            border: 6px solid #333;
+            border-top: 6px solid #00ffcc;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        p {
+            margin-top: 25px;
+            font-size: 18px;
+            color: #ccc;
+            opacity: 0;
+            animation: fadeIn 1.5s ease forwards;
+            animation-delay: 1s;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="logo">💻 موقع تعلم البرمجة</div>
+    <div class="loader"></div>
+    <p>جارٍ تحميل الموقع...</p>
+
+    <script>
+        setTimeout(() => { window.location.href = "index.html"; }, 2500);
+    </script>
+
+</body>
+
+</html>

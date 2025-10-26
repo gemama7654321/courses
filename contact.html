@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>تواصل معنا</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="javascript.html">JavaScript</a>
+            <a href="java.html">Java</a>
+            <a href="contact.html">تواصل معنا</a>
+            <a href="about.html">عن الموقع</a>
+        </nav>
+    </header>
+
+    <section class="page-content">
+        <h2>أرسل لنا رسالة</h2>
+        <form class="contact-form" onsubmit="sendMessage(event)">
+            <input type="text" placeholder="اسمك" required>
+            <input type="email" placeholder="البريد الإلكتروني" required>
+            <textarea placeholder="رسالتك" rows="5" required></textarea>
+            <button type="submit">إرسال</button>
+            <p id="msg" style="color:#0ff;"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 موقع تعلم البرمجة - جميع الحقوق محفوظة ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلم HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>تعلم HTML</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="javascript.html">JavaScript</a>
+            <a href="java.html">Java</a>
+            <a href="contact.html">تواصل معنا</a>
+            <a href="about.html">عن الموقع</a>
+        </nav>
+    </header>
+
+    <section class="page-content">
+
+        <!-- درس 1 -->
+        <section class="lesson" id="lesson1">
+            <h3>درس 1: مقدمة HTML</h3>
+            <p>HTML هي لغة ترميز تُستخدم لبناء صفحات الويب.</p>
+            <img src="images/html-intro.png" alt="مقدمة HTML"
+                style="max-width:100%; border-radius:10px; margin-top:10px;">
+            <video width="100%" height="400" controls style="margin-top:15px;">
+                <source src="videos/html-lesson1-part1.mp4" type="video/mp4">
+                متصفحك لا يدعم عرض الفيديو.
+            </video>
+            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ar"&gt;
+&lt;head&gt;&lt;meta charset="UTF-8"&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;مرحبا بالعالم!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+            <h4>النتيجة:</h4>
+            <div class="output" style="border:1px solid #00ffcc; padding:15px; border-radius:10px;">
+                <h1>مرحبا بالعالم!</h1>
+            </div>
+        </section>
+
+        <!-- درس 2 -->
+        <section class="lesson" id="lesson2">
+            <h3>درس 2: العناصر الأساسية</h3>
+            <p>نتعرف على الفقرات والعناوين والقوائم.</p>
+            <img src="images/html-elements.png" alt="عناصر HTML"
+                style="max-width:100%; border-radius:10px; margin-top:10px;">
+            <video width="100%" height="400" controls style="margin-top:15px;">
+                <source src="videos/html-lesson2-part1.mp4" type="video/mp4">
+                متصفحك لا يدعم عرض الفيديو.
+            </video>
+            <pre>
+&lt;h1&gt;عنوان رئيسي&lt;/h1&gt;
+&lt;p&gt;هذه فقرة تجريبية.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;عنصر 1&lt;/li&gt;&lt;li&gt;عنصر 2&lt;/li&gt;&lt;/ul&gt;
+    </pre>
+            <h4>النتيجة:</h4>
+            <div class="output" style="border:1px solid #00ffcc; padding:15px; border-radius:10px;">
+                <h1>عنوان رئيسي</h1>
+                <p>هذه فقرة تجريبية.</p>
+                <ul>
+                    <li>عنصر 1</li>
+                    <li>عنصر 2</li>
+                </ul>
+            </div>
+        </section>
+
+    </section>
+
+    <footer>
+        <p>© 2025 موقع تعلم البرمجة - جميع الحقوق محفوظة ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
